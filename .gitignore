@@ -1,0 +1,9 @@
+# Exécutables V
+main
+main.exe
+*.exe
+V-HelloWorld
+
+# Cache V
+.v/
+*.tmp
